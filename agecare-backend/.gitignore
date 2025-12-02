@@ -1,0 +1,101 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Dependency cache
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Build output
+dist/
+build/
+.out/
+.cache/
+.parcel-cache/
+
+# Coverage directory
+coverage/
+*.lcov
+.nyc_output
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.*.local
+
+# Optional eslint and stylelint cache
+.eslintcache
+.stylelintcache
+
+# REPL history
+.node_repl_history
+
+# Output of npm pack
+*.tgz
+
+# Lock files
+.lock-wscript
+
+# Bower
+bower_components
+
+# Snowpack
+web_modules/
+
+# Next.js
+.next/
+out/
+
+# Nuxt.js
+.nuxt/
+dist/
+
+# VuePress
+.vuepress/dist/
+.temp/
+
+# Gatsby
+.cache/
+
+# Docusaurus
+.docusaurus/
+
+# Serverless
+.serverless/
+
+# Others
+.DS_Store
+Thumbs.db
+*.bak
+*.orig
+.vercel
